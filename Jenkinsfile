@@ -18,6 +18,12 @@ pipeline {
             steps {
                 echo 'Testing...'
             }
+            stage('Archive') {
+                steps {
+                    archiveArtifacts
+                       artifacts: 'target/*.jar'
+                }
+            }
         }
     }
 }
