@@ -1,23 +1,23 @@
 pipeline {
-agent any
+    agent any
 
-stages {
-stage('Clone') {
-steps {
-echo 'Cloning done'
-}
-}
+    stages {
+        stage('Clone') {
+            steps {
+                echo 'Cloning done'
+            }
+        }
 
-stage('Build') {
-steps {
-bat 'mvn clean install'
-}
-}
+        stage('Build') {
+            steps {
+                bat 'mvn clean install'
+            }
+        }
 
-stage('Test') {
-steps {
-echo 'Testing...'
-}
-}
-}
+            stage('Test') {
+            steps {
+                echo 'Testing...'
+            }
+        }
+    }
 }
